@@ -20,10 +20,6 @@
       "dest": "/public/therapist.html"
     },
     {
-      "src": "/(.*\\.(css|js|png|jpg|gif|svg))",
-      "dest": "/public/$1"
-    },
-    {
       "src": "/(.*)",
       "dest": "/public/index.html"
     }
